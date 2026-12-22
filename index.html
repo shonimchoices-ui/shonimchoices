@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShoNim Choices — Pakistan Online Store | Cash on Delivery</title>
+<meta name="description" content="ShoNim Choices: perfumes, beauty, kitchen, home essentials, electronics, fashion, bags, fitness aur mother & baby products. Cash on Delivery all over Pakistan. Order on WhatsApp 0302-0074606.">
+<meta property="og:title" content="ShoNim Choices — Cash on Delivery, All Over Pakistan">
+<meta property="og:description" content="100+ handpicked products: perfumes, fashion, kitchen, beauty, electronics aur bohat kuch. Ghar baithe order karein, payment delivery par.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="logo.webp">
+<meta name="theme-color" content="#f97316">
+<link rel="icon" type="image/webp" href="favicon.webp">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="announce">
+  <span><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> Cash on Delivery — All Over Pakistan</span>
+  <span class="announce-sep" aria-hidden="true">|</span>
+  <span><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp Par Aasan Order: 0302-0074606</span>
+</div>
+
+<header class="header" id="top">
+  <a class="brand" href="#/" aria-label="ShoNim Choices home">
+    <img src="logo.webp" alt="ShoNim Choices" height="54">
+  </a>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="#/">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#categories">Categories</a>
+    <a href="#why">Why Us</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="header-actions">
+    <button class="icon-btn" id="headerSearchBtn" aria-label="Search products" title="Search">
+      <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+    </button>
+    <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+      <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+      <span class="cart-label">Cart</span>
+      <span class="cart-count" id="cartCount" hidden>0</span>
+    </button>
+  </div>
+</header>
+
+<main>
+<div id="homeView">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Pakistan ka apna online bazaar</p>
+        <h1>Har choice, <span class="accent">best choice.</span><br>Ghar baithe shopping, payment delivery par.</h1>
+        <p class="hero-sub">Perfumes, fashion, kitchen gadgets, beauty, electronics aur bohat kuch — 100+ handpicked products, Cash on Delivery ke saath, poore Pakistan mein.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#shop"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i> Shop Now</a>
+          <a class="btn btn-wa" href="https://wa.me/923020074606?text=Assalamualaikum!%20Mujhe%20ShoNim%20Choices%20se%20order%20karna%20hai." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp Par Order Karein</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong id="statProducts">100+</strong><span><i class="fa-solid fa-boxes-stacked" aria-hidden="true"></i> Products</span></li>
+          <li><strong>COD</strong><span><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> Cash on Delivery</span></li>
+          <li><strong>3–5 Days</strong><span><i class="fa-solid fa-truck-fast" aria-hidden="true"></i> Fast Delivery</span></li>
+        </ul>
+      </div>
+      <div class="hero-cards" id="heroCards" aria-hidden="true"></div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section" id="categories">
+    <div class="section-head reveal">
+      <h2>Shop by Category</h2>
+      <p>Apni pasand ki category chunein — products foran filter ho jayenge.</p>
+    </div>
+    <div class="cat-grid" id="catGrid"></div>
+  </section>
+
+  <!-- BEST SELLERS -->
+  <section class="section section-alt" id="best">
+    <div class="section-head reveal">
+      <h2>Best Sellers <i class="fa-solid fa-fire accent" aria-hidden="true"></i></h2>
+      <p>Is month sab se zyada bikne wale products — sold counts real hain, andaza nahi.</p>
+    </div>
+    <div class="best-scroll" id="bestScroll" tabindex="0" aria-label="Best selling products, scroll horizontally"></div>
+  </section>
+
+  <!-- SHOP -->
+  <section class="section" id="shop">
+    <div class="section-head reveal">
+      <h2>All Products</h2>
+      <p id="shopCount"></p>
+    </div>
+    <div class="shop-tools">
+      <label class="search-box">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input type="search" id="searchInput" placeholder="Search products… e.g. perfume, hoodie, slicer" aria-label="Search products">
+      </label>
+      <label class="sort-box">
+        <span>Sort</span>
+        <select id="sortSelect" aria-label="Sort products">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="rating">Top Rated</option>
+          <option value="sold">Most Sold</option>
+        </select>
+      </label>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    <div class="grid" id="productGrid"></div>
+    <p class="empty" id="emptyState" hidden><i class="fa-solid fa-box-open" aria-hidden="true"></i> Koi product nahi mila. Search ya category badal kar try karein.</p>
+  </section>
+
+  <!-- WHY -->
+  <section class="section section-alt" id="why">
+    <div class="section-head reveal">
+      <h2>Why ShoNim Choices?</h2>
+      <p>Simple, saaf-suthra aur customer-first — isi liye log wapas aate hain.</p>
+    </div>
+    <div class="why-grid">
+      <article class="why-card reveal"><div class="why-icon"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i></div><h3>Cash on Delivery</h3><p>Pehle product haath mein, phir payment. Advance payment ki koi tension nahi.</p></article>
+      <article class="why-card reveal"><div class="why-icon"><i class="fa-solid fa-truck-fast" aria-hidden="true"></i></div><h3>Fast Nationwide Delivery</h3><p>Poore Pakistan mein delivery, aam tor par 3–5 working days mein aap ke darwaze par.</p></article>
+      <article class="why-card reveal"><div class="why-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div><h3>Quality Checked Products</h3><p>Har product rating, reviews aur sold counts dekh kar chuna gaya hai — fazool cheezein list mein nahi.</p></article>
+      <article class="why-card reveal"><div class="why-icon"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></div><h3>WhatsApp Support</h3><p>Sawal ho ya order confirm karna ho — ek message par jawab. Number: 0302-0074606.</p></article>
+    </div>
+  </section>
+
+  <!-- HOW TO ORDER -->
+  <section class="section" id="how">
+    <div class="section-head reveal">
+      <h2>Order Karna Bohat Aasan Hai</h2>
+      <p>Sirf 3 steps — 1 minute se bhi kam.</p>
+    </div>
+    <ol class="steps">
+      <li class="reveal"><span class="step-num">1</span><h3><i class="fa-solid fa-basket-shopping accent" aria-hidden="true"></i> Product Chunein</h3><p>Pasandeeda product cart mein add karein, ya seedha “Buy Now” dabayein.</p></li>
+      <li class="reveal"><span class="step-num">2</span><h3><i class="fa-solid fa-pen-to-square accent" aria-hidden="true"></i> Details Bharein</h3><p>Naam, mobile number, sheher aur address likhein — order WhatsApp par hamare paas aa jayega.</p></li>
+      <li class="reveal"><span class="step-num">3</span><h3><i class="fa-solid fa-money-bill-wave accent" aria-hidden="true"></i> Delivery Par Payment</h3><p>Product ghar pohanchne par cash payment karein. Bas, ho gaya!</p></li>
+    </ol>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="section-head reveal">
+      <h2>Aksar Poochhe Jane Wale Sawal</h2>
+      <p>Phir bhi sawal ho to WhatsApp kar dein: 0302-0074606</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq reveal"><summary>Payment kese karni hai?</summary><p>Cash on Delivery hai — jab product aap ke ghar pohanch jaye, tab rider ko cash payment karein. Advance payment ki zaroorat nahi.</p></details>
+      <details class="faq reveal"><summary>Delivery charges kitne hain?</summary><p>Har order par fixed Rs 130 delivery charges hain, chahe aap ek product lein ya zyada. Total aap ko order se pehle hi clear nazar aata hai — koi hidden charges nahi.</p></details>
+      <details class="faq reveal"><summary>Delivery mein kitna time lagta hai?</summary><p>Aam tor par 3–5 working days lagte hain. Sheher aur area ke hisaab se thoda farq ho sakta hai; order confirm karte waqt hum aap ko bata dein ge.</p></details>
+      <details class="faq reveal"><summary>Order kese place karoon?</summary><p>Product page par “Buy Now” dabayein ya cart se checkout karein. Apni details bharein, phir WhatsApp khul jayega jahan order message pehle se likha hoga — bas Send dabana hai.</p></details>
+      <details class="faq reveal"><summary>Agar product mein koi masla ho to?</summary><p>Foran WhatsApp (0302-0074606) par rabta karein aur product ki photo bhej dein. Hum masla check karke exchange ya munasib hal ki poori koshish karein ge.</p></details>
+      <details class="faq reveal"><summary>Kya mein order cancel kar sakta/sakti hoon?</summary><p>Order dispatch hone se pehle WhatsApp par message karke cancel kar sakte hain. Dispatch ke baad cancel mushkil ho jata hai, is liye jald bata dein.</p></details>
+    </div>
+  </section>
+</div>
+
+<!-- PRODUCT DETAILS PAGE (hash route: #/product/<CODE>) -->
+<section id="productView" class="product-view" hidden aria-label="Product details"></section>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <a class="brand brand-light" href="#/" aria-label="ShoNim Choices home"><img src="logo-light.webp" alt="ShoNim Choices" height="54"></a>
+      <p>Pakistan ke liye handpicked online shopping — Cash on Delivery ke saath, poore mulk mein.</p>
+    </div>
+    <nav aria-label="Footer categories">
+      <h3>Categories</h3>
+      <ul id="footerCats"></ul>
+    </nav>
+    <nav aria-label="Footer quick links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#shop">Shop All Products</a></li>
+        <li><a href="#best">Best Sellers</a></li>
+        <li><a href="#why">Why ShoNim Choices</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h3>Contact</h3>
+      <p><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp / Call:<br><a class="footer-wa" href="https://wa.me/923020074606" target="_blank" rel="noopener">0302-0074606</a></p>
+      <p><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> Cash on Delivery — all over Pakistan</p>
+    </div>
+  </div>
+  <p class="copyright">© <span id="year"></span> ShoNim Choices. All rights reserved.</p>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="wa-float" href="https://wa.me/923020074606?text=Assalamualaikum!%20Mujhe%20ShoNim%20Choices%20se%20order%20karna%20hai." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+</a>
+
+<!-- Cart drawer -->
+<div class="overlay overlay-right" id="cartOverlay" hidden>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-label="Shopping cart">
+    <div class="drawer-head">
+      <h2><i class="fa-solid fa-cart-shopping accent" aria-hidden="true"></i> Your Cart <span id="drawerCount"></span></h2>
+      <button class="close-btn" id="cartClose" aria-label="Close cart"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    </div>
+    <div class="drawer-items" id="cartItems"></div>
+    <div class="drawer-foot" id="cartFoot">
+      <div class="totals">
+        <p><span>Subtotal</span><strong id="subTotal">Rs 0</strong></p>
+        <p><span>Delivery</span><strong>Rs 130</strong></p>
+        <p class="grand"><span>Total (COD)</span><strong id="grandTotal">Rs 0</strong></p>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Checkout on WhatsApp</button>
+      <button class="btn btn-ghost btn-block" id="continueBtn">Continue Shopping</button>
+    </div>
+  </aside>
+</div>
+
+<!-- Checkout modal -->
+<div class="overlay" id="checkoutOverlay" hidden>
+  <div class="modal modal-checkout" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <button class="close-btn" id="checkoutClose" aria-label="Close checkout"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <h2 id="checkoutTitle"><i class="fa-solid fa-money-bill-wave accent" aria-hidden="true"></i> Checkout — Cash on Delivery</h2>
+    <div class="checkout-summary" id="checkoutSummary"></div>
+    <form id="checkoutForm" novalidate>
+      <label>Full Name *
+        <input type="text" id="fName" autocomplete="name" placeholder="e.g. Ahmed Khan" required>
+      </label>
+      <label>WhatsApp / Mobile Number *
+        <input type="tel" id="fPhone" autocomplete="tel" inputmode="tel" placeholder="e.g. 0300 1234567" required>
+      </label>
+      <label>City *
+        <input type="text" id="fCity" autocomplete="address-level2" placeholder="e.g. Lahore" required>
+      </label>
+      <label>Full Address *
+        <textarea id="fAddress" rows="3" autocomplete="street-address" placeholder="House, street, area, nearest landmark…" required></textarea>
+      </label>
+      <label>Note (optional)
+        <input type="text" id="fNote" placeholder="Koi khaas hidayat?">
+      </label>
+      <p class="form-error" id="formError" role="alert" hidden></p>
+      <button type="submit" class="btn btn-wa btn-block"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Send Order on WhatsApp</button>
+      <p class="modal-note">Send dabane par WhatsApp khulega — order message pehle se likha hoga. Payment delivery par cash mein hogi.</p>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
