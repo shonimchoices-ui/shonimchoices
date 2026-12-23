@@ -264,3 +264,18 @@ button{font:inherit;cursor:pointer}
   .announce{font-size:.78rem}
   .announce-sep{display:none}
 }
+
+/* --- Quick wins 2026-12-23: free-delivery progress, sticky mobile buy bar --- */
+.free-delivery{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:10px 12px;margin-bottom:12px}
+.free-delivery p{margin:0 0 8px;font-size:.9rem;color:#7c2d12}
+.fd-bar{height:8px;background:#ffedd5;border-radius:99px;overflow:hidden}
+.fd-fill{height:100%;width:0;background:linear-gradient(90deg,#fb923c,#ea580c);border-radius:99px;transition:width .35s ease}
+.pd-sticky{display:none}
+@media (max-width:760px){
+  .pd-sticky{display:flex;align-items:center;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid #fed7aa;box-shadow:0 -6px 24px rgba(0,0,0,.12);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+  .pd-sticky-price{font-weight:800;font-size:1.05rem;color:#1c1917;line-height:1.15;margin-right:auto}
+  .pd-sticky-price small{display:block;font-weight:600;font-size:.72rem;color:#ea580c}
+  .pd-sticky .btn{padding:12px 16px}
+  .product-view{padding-bottom:92px}
+  .wa-float{bottom:96px}
+}

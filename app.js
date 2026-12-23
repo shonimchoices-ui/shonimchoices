@@ -3,6 +3,8 @@
   "use strict";
   var WHATSAPP_NUMBER = "923020074606";
   var DELIVERY = 130; /* order totals only */
+  var FREE_DELIVERY_THRESHOLD = 2999;
+  function deliveryFor(sub) { return sub >= FREE_DELIVERY_THRESHOLD ? 0 : DELIVERY; }
   var PRODUCTS = window.SHONIM_PRODUCTS || [];
   var byCode = {};
   PRODUCTS.forEach(function (p) { byCode[p.code] = p; });
@@ -128,9 +130,19 @@
           '<button class="ci-remove" data-remove="' + idx + '" aria-label="Remove item" title="Remove"><i class="fa-solid fa-trash-can" aria-hidden="true"></i></button></div></div>';
       }).join("");
     }
-    var sub = cartSubtotal();
+    var sub = cartSubtotal(), del = deliveryFor(sub);
     $("subTotal").textContent = fmt(sub);
-    $("grandTotal").textContent = fmt(cart.length ? sub + DELIVERY : 0);
+    $("deliveryTotal").textContent = cart.length && del === 0 ? "FREE" : fmt(DELIVERY);
+    $("grandTotal").textContent = fmt(cart.length ? sub + del : 0);
+    var fdText = $("freeDeliveryText"), fdFill = $("fdFill"), fdWrap = $("fdBarWrap");
+    if (fdText && fdFill) {
+      var pct = Math.min(100, Math.round(sub / FREE_DELIVERY_THRESHOLD * 100));
+      fdFill.style.width = pct + "%";
+      if (fdWrap) fdWrap.setAttribute("aria-valuenow", Math.min(sub, FREE_DELIVERY_THRESHOLD));
+      fdText.innerHTML = sub >= FREE_DELIVERY_THRESHOLD
+        ? '<i class="fa-solid fa-circle-check" aria-hidden="true"></i> Mubarak! Aap ke order par delivery <strong>FREE</strong> hai.'
+        : '<i class="fa-solid fa-truck-fast" aria-hidden="true"></i> Sirf <strong>' + fmt(FREE_DELIVERY_THRESHOLD - sub) + '</strong> aur add karein aur delivery <strong>FREE</strong> payein (Rs 2,999+ par).';
+    }
     $("checkoutBtn").disabled = !cart.length;
     $("checkoutBtn").style.opacity = cart.length ? "1" : ".55";
   }
@@ -148,14 +160,15 @@
     var list = currentCheckoutItems();
     if (!list.length) { toast("Pehle cart mein product add karein"); return; }
     var sub = list.reduce(function (s, i) { return s + byCode[i.code].price * i.qty; }, 0);
+    var del = deliveryFor(sub);
     $("checkoutSummary").innerHTML =
       list.map(function (i) {
         var p = byCode[i.code], vt = variantText(i.variants);
         return "<p><span>" + esc(p.name) + (vt ? " (" + esc(vt) + ")" : "") + " x " + i.qty + "</span><strong>" + fmt(p.price * i.qty) + "</strong></p>";
       }).join("") +
       "<p><span>Subtotal</span><strong>" + fmt(sub) + "</strong></p>" +
-      "<p><span>Delivery</span><strong>" + fmt(DELIVERY) + "</strong></p>" +
-      '<p class="grand"><span>Total (Cash on Delivery)</span><strong>' + fmt(sub + DELIVERY) + "</strong></p>";
+      "<p><span>Delivery</span><strong>" + (del === 0 ? "FREE" : fmt(del)) + "</strong></p>" +
+      '<p class="grand"><span>Total (Cash on Delivery)</span><strong>' + fmt(sub + del) + "</strong></p>";
     $("formError").hidden = true;
     closeCart();
     $("checkoutOverlay").hidden = false;
@@ -170,7 +183,9 @@
     var err = $("formError");
     function fail(msg) { err.textContent = msg; err.hidden = false; }
     if (name.length < 3) return fail("Baraye meharbani apna poora naam likhein.");
-    if (phone.replace(/\D/g, "").length < 10) return fail("Sahi mobile / WhatsApp number likhein (kam az kam 10 digits).");
+    var phoneDigits = phone.replace(/[\s\-()]/g, "");
+    if (!/^(\+92|92|0)3\d{9}$/.test(phoneDigits)) return fail("Sahi Pakistani mobile number likhein, masalan 0300 1234567.");
+    phone = "0" + phoneDigits.replace(/^(\+92|92)/, "").replace(/^0/, "");
     if (!city) return fail("Apna sheher likhein.");
     if (address.length < 10) return fail("Poora address likhein taake delivery aasan ho.");
     err.hidden = true;
@@ -184,7 +199,8 @@
       if (vt) lines.push("   " + vt);
       lines.push("   Quantity: " + i.qty + "  |  Price: " + fmt(p.price) + "  |  Total: " + fmt(p.price * i.qty));
     });
-    lines.push("", "Subtotal: " + fmt(sub), "Delivery: " + fmt(DELIVERY), "Grand Total (COD): " + fmt(sub + DELIVERY),
+    var del = deliveryFor(sub);
+    lines.push("", "Subtotal: " + fmt(sub), "Delivery: " + (del === 0 ? "FREE (Rs 2,999+ order)" : fmt(del)), "Grand Total (COD): " + fmt(sub + del),
       "", "CUSTOMER DETAILS:", "Name: " + name, "Phone: " + phone, "City: " + city, "Address: " + address);
     if (note) lines.push("Note: " + note);
     lines.push("", "Payment: Cash on Delivery");
@@ -335,6 +351,11 @@
             '<button class="btn btn-outline" id="pdAdd"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Add to Cart</button>' +
             '<button class="btn btn-primary" id="pdBuy"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Buy Now</button>' +
           "</div>" +
+          '<div class="pd-sticky" aria-label="Quick buy">' +
+            '<div class="pd-sticky-price">' + fmt(p.price) + '<small>Cash on Delivery</small></div>' +
+            '<button class="btn btn-outline" id="pdAddSticky" aria-label="Add to cart"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i></button>' +
+            '<button class="btn btn-primary" id="pdBuySticky"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Buy Now</button>' +
+          "</div>" +
           '<div class="share-row">' +
             '<button class="share-btn" id="pdShare"><i class="fa-solid fa-share-nodes" aria-hidden="true"></i> Share Product</button>' +
             '<button class="share-btn" id="pdCopy"><i class="fa-solid fa-link" aria-hidden="true"></i> Copy Link</button>' +
@@ -407,10 +428,13 @@
     });
     $("pdMinus").addEventListener("click", function () { pdState.qty = Math.max(1, pdState.qty - 1); $("pdQty").textContent = pdState.qty; });
     $("pdPlus").addEventListener("click", function () { pdState.qty = Math.min(99, pdState.qty + 1); $("pdQty").textContent = pdState.qty; });
-    $("pdAdd").addEventListener("click", function () { addToCart(p.code, pdState.qty, Object.assign({}, pdState.selected)); openCart(); });
-    $("pdBuy").addEventListener("click", function () {
-      openCheckout([{ code: p.code, qty: pdState.qty, variants: Object.assign({}, pdState.selected) }]);
-    });
+    function doAdd() { addToCart(p.code, pdState.qty, Object.assign({}, pdState.selected)); openCart(); }
+    function doBuy() { openCheckout([{ code: p.code, qty: pdState.qty, variants: Object.assign({}, pdState.selected) }]); }
+    $("pdAdd").addEventListener("click", doAdd);
+    $("pdBuy").addEventListener("click", doBuy);
+    var addSticky = $("pdAddSticky"), buySticky = $("pdBuySticky");
+    if (addSticky) addSticky.addEventListener("click", doAdd);
+    if (buySticky) buySticky.addEventListener("click", doBuy);
     function copyLink() {
       var url = shareUrl(p.code);
       function done() { toast("Product link copy ho gaya"); }

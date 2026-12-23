@@ -1,5 +1,112 @@
-/* ShoNim Choices product catalogue (101 products) — selling prices; order totals par delivery add hoti hai. */
+/* ShoNim Choices product catalogue (106 products) — selling prices; order totals par delivery add hoti hai. */
 window.SHONIM_PRODUCTS = [
+ {
+  "name": "Wool Knee Warmers with Fitting Belt, 2 Pcs",
+  "code": "MZ1712200077AAOEBG",
+  "category": "Fashion Accessories",
+  "price": 850,
+  "rating": 4.7,
+  "reviews": 35,
+  "sold": 77,
+  "loved": "339+",
+  "images": [
+   "https://static.markaz.app/pakistan/products/1712-151-662923-product-1.webp",
+   "https://static.markaz.app/pakistan/products/1712-151-662923-product-2.webp",
+   "https://static.markaz.app/pakistan/products/1712-151-662923-product-3.webp"
+  ],
+  "variants": {},
+  "description": "Wool knee warmers with fitting belt, pack of 2. Bike riders aur buzurgon ke liye sardiyon mein ghutnon ko garam rakhein. Unisex, easy to wear and wash."
+ },
+ {
+  "name": "Men Black Royal Crest Hoodie Track Suit with Gold Floral Sleeves",
+  "code": "MZ1009200102RN",
+  "category": "Men's Fashion",
+  "price": 2340,
+  "rating": 4.3,
+  "reviews": 127,
+  "sold": 138,
+  "loved": "1,062+",
+  "images": [
+   "https://static.markaz.app/pakistan/products/1009-167-682954-product-1.webp",
+   "https://static.markaz.app/pakistan/products/1009-167-682954-product-2.webp",
+   "https://static.markaz.app/pakistan/products/1009-167-682954-product-3.webp",
+   "https://static.markaz.app/pakistan/products/1009-167-682954-product-4.webp",
+   "https://static.markaz.app/pakistan/products/1009-167-682954-product-5.webp"
+  ],
+  "variants": {
+   "Size": [
+    "Small",
+    "Medium",
+    "Large",
+    "X-Large",
+    "2X-Large"
+   ]
+  },
+  "description": "Premium black fleece hoodie & jogger set with royal gold crest logo and gold floral sleeve detailing. Soft warm inner lining, adjustable hood and drawstring waist. 2 pcs."
+ },
+ {
+  "name": "Black Spider Logo Printed Fleece Hoodie for Men & Women",
+  "code": "MZ2372200002TA",
+  "category": "Men's Fashion",
+  "price": 1469,
+  "rating": 4.5,
+  "reviews": 12,
+  "sold": 53,
+  "loved": "524+",
+  "images": [
+   "https://static.markaz.app/pakistan/products/2372-69-MZ2372200002TA-781428001-product-1.webp",
+   "https://static.markaz.app/pakistan/products/2372-69-MZ2372200002TA-781428001-product-2.webp",
+   "https://static.markaz.app/pakistan/products/2372-69-MZ2372200002TA-781428001-product-3.webp",
+   "https://static.markaz.app/pakistan/products/2372-69-MZ2372200002TA-781428001-product-4.webp"
+  ],
+  "variants": {},
+  "description": "Black fleece printed hoodie with spider logo, 1 pc. Sardiyon ke liye garam aur stylish — men aur women dono ke liye."
+ },
+ {
+  "name": "Women Wool Fingerless Gloves Warm Winter Wear, 2 Pcs",
+  "code": "MZ1517200026TNSP",
+  "category": "Fashion Accessories",
+  "price": 690,
+  "rating": 4.0,
+  "reviews": 27,
+  "sold": 15,
+  "loved": "989+",
+  "images": [
+   "https://static.markaz.app/pakistan/products/1517-194-517543-product-1.jpeg",
+   "https://static.markaz.app/pakistan/products/1517-194-517543-product-2.jpeg",
+   "https://static.markaz.app/pakistan/products/1517-194-517543-product-3.jpeg",
+   "https://static.markaz.app/pakistan/products/1517-194-517543-product-4.jpeg",
+   "https://static.markaz.app/pakistan/products/1517-194-517543-product-5.jpeg"
+  ],
+  "variants": {
+   "Color": [
+    "Black",
+    "Blue",
+    "Brown",
+    "Maroon",
+    "Red"
+   ]
+  },
+  "description": "Women wool fingerless gloves, pack of 2. Haath garam, ungliyan free — mobile chalana aur kaam karna aasan. Elegant winter design."
+ },
+ {
+  "name": "HasbunAllah Wooden Wall Clock with Arabic Calligraphy & LED Light",
+  "code": "MZ126120003MRTS",
+  "category": "Islamic",
+  "price": 1269,
+  "rating": 4.4,
+  "reviews": 211,
+  "sold": 36,
+  "loved": "4,898+",
+  "images": [
+   "https://static.markaz.app/pakistan/products/1261-119-424182-product-1.jpeg",
+   "https://static.markaz.app/pakistan/products/1261-119-424182-product-2.jpeg",
+   "https://static.markaz.app/pakistan/products/1261-119-424182-product-3.jpeg",
+   "https://static.markaz.app/pakistan/products/1261-119-424182-product-4.jpeg"
+  ],
+  "variants": {},
+  "description": "Wooden wall clock with HasbunAllah Arabic calligraphy and LED light. Ghar ki sajawat ke liye khoobsurat Islamic decor piece."
+ },
  {
   "name": "Janan & Zarar Gold Edition Unisex Woody Perfume Set 200ml",
   "code": "MZ67400000238CYCH",
