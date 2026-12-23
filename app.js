@@ -319,7 +319,7 @@
     var waShare = "https://wa.me/?text=" + encodeURIComponent(p.name + " — " + fmt(p.price) + " | ShoNim Choices: " + shareUrl(code));
     $("productView").innerHTML =
       '<nav class="breadcrumb" aria-label="Breadcrumb"><a href="#/">Home</a> <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>' +
-      ' <a href="#shop" data-cat-link="' + esc(p.category) + '">' + esc(p.category) + '</a> <i class="fa-solid fa-chevron-right" aria-hidden="true"></i> <span>' + esc(p.name) + "</span></nav>" +
+      ' <a href="#shop" data-cat-link="' + esc(p.category) + '">' + esc(p.category) + '</a> <i class="fa-solid fa-chevron-right" aria-hidden="true"></i> <span class="bc-title">' + esc(p.name) + "</span></nav>" +
       '<button class="back-btn" id="pdBack"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to Shop</button>' +
       '<div class="pd-layout">' +
         '<div class="pd-gallery"><div class="pd-main">' +
