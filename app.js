@@ -59,6 +59,20 @@
     else if (p.loved) bits.push('<span><i class="fa-solid fa-heart accent" aria-hidden="true"></i> ' + esc(p.loved) + " loved</span>");
     return bits.join("");
   }
+  function reviewsHTML(p) {
+    var list = (p.review_texts || []).filter(function (r) { return r && r.text; });
+    if (!list.length) return "";
+    var cards = list.map(function (r) {
+      return '<article class="review-card"><div class="review-head"><span class="review-avatar" aria-hidden="true">' +
+        esc(String(r.name || "C").trim().charAt(0).toUpperCase()) + '</span><div><strong>' + esc(r.name || "Customer") +
+        '</strong><div class="review-stars">' + stars(r.stars || 5) + '</div></div></div><p>' + esc(r.text) + "</p></article>";
+    }).join("");
+    return '<section class="pd-reviews"><h2><i class="fa-solid fa-star accent" aria-hidden="true"></i> Customer Reviews</h2>' +
+      (p.rating ? '<p class="reviews-summary">' + stars(p.rating) + " <strong>" + p.rating + " / 5</strong>" +
+        (p.reviews ? " · " + Number(p.reviews).toLocaleString("en-PK") + " reviews" : "") + "</p>" : "") +
+      '<div class="review-list">' + cards + "</div>" +
+      '<p class="reviews-note">Ye reviews is product ke verified Markaz customers ke hain.</p></section>';
+  }
   function badgeHTML(p) {
     if (p.sold) return '<span class="badge"><i class="fa-solid fa-fire" aria-hidden="true"></i> ' + p.sold + " sold this month</span>";
     if (p.loved) return '<span class="badge badge-loved"><i class="fa-solid fa-heart" aria-hidden="true"></i> ' + esc(p.loved) + " loved</span>";
@@ -368,6 +382,7 @@
           "</div>" +
           '<div class="pd-desc"><h2><i class="fa-solid fa-circle-info accent" aria-hidden="true"></i> Product Details</h2><p>' + esc(p.description || "") + "</p>" +
           '<p class="pd-code">Product Code: <strong>' + esc(p.code) + "</strong></p></div>" +
+          reviewsHTML(p) +
         "</div>" +
       "</div>" +
       (related.length ? '<div class="related"><h2>Related Products</h2><div class="grid">' + related.map(cardHTML).join("") + "</div></div>" : "");
