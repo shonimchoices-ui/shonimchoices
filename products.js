@@ -15,7 +15,29 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/1712-151-662923-product-3.webp"
   ],
   "variants": {},
-  "description": "Wool knee warmers with fitting belt, pack of 2. Bike riders aur buzurgon ke liye sardiyon mein ghutnon ko garam rakhein. Unisex, easy to wear and wash."
+  "description": "Wool knee warmers with fitting belt, pack of 2. Bike riders aur buzurgon ke liye sardiyon mein ghutnon ko garam rakhein. Unisex, easy to wear and wash.",
+  "review_texts": [
+   {
+    "name": "M/A,Store",
+    "stars": 5,
+    "text": "Good quality ha zbardast"
+   },
+   {
+    "name": "online sale mela",
+    "stars": 4,
+    "text": "thanks markaz happy customer and delivery time good"
+   },
+   {
+    "name": "top ever",
+    "stars": 5,
+    "text": "nice stuff thanks"
+   },
+   {
+    "name": "SK New Brand",
+    "stars": 5,
+    "text": "MashAllah Bohat achi product thi thank you seller"
+   }
+  ]
  },
  {
   "name": "Men Black Royal Crest Hoodie Track Suit with Gold Floral Sleeves",
@@ -42,7 +64,29 @@ window.SHONIM_PRODUCTS = [
     "2X-Large"
    ]
   },
-  "description": "Premium black fleece hoodie & jogger set with royal gold crest logo and gold floral sleeve detailing. Soft warm inner lining, adjustable hood and drawstring waist. 2 pcs."
+  "description": "Premium black fleece hoodie & jogger set with royal gold crest logo and gold floral sleeve detailing. Soft warm inner lining, adjustable hood and drawstring waist. 2 pcs.",
+  "review_texts": [
+   {
+    "name": "Shahzaib collection",
+    "stars": 5,
+    "text": "good nice quality"
+   },
+   {
+    "name": "Muhammad",
+    "stars": 5,
+    "text": "Very excellent quality i like it"
+   },
+   {
+    "name": "AH fashion empire",
+    "stars": 5,
+    "text": "galat size bhej diya customer bahut naraj hua quality bhi normal hai"
+   },
+   {
+    "name": "Trending Mart",
+    "stars": 5,
+    "text": "customer satisfied"
+   }
+  ]
  },
  {
   "name": "Black Spider Logo Printed Fleece Hoodie for Men & Women",
@@ -60,7 +104,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/2372-69-MZ2372200002TA-781428001-product-4.webp"
   ],
   "variants": {},
-  "description": "Black fleece printed hoodie with spider logo, 1 pc. Sardiyon ke liye garam aur stylish — men aur women dono ke liye."
+  "description": "Black fleece printed hoodie with spider logo, 1 pc. Sardiyon ke liye garam aur stylish — men aur women dono ke liye.",
+  "review_texts": [
+   {
+    "name": "Muhammad Haris",
+    "stars": 5,
+    "text": "good"
+   }
+  ]
  },
  {
   "name": "Women Wool Fingerless Gloves Warm Winter Wear, 2 Pcs",
@@ -87,7 +138,29 @@ window.SHONIM_PRODUCTS = [
     "Red"
    ]
   },
-  "description": "Women wool fingerless gloves, pack of 2. Haath garam, ungliyan free — mobile chalana aur kaam karna aasan. Elegant winter design."
+  "description": "Women wool fingerless gloves, pack of 2. Haath garam, ungliyan free — mobile chalana aur kaam karna aasan. Elegant winter design.",
+  "review_texts": [
+   {
+    "name": "loop and buy",
+    "stars": 4,
+    "text": "price bhot zadha hai baki quality to achi hai"
+   },
+   {
+    "name": "sadaf beauty hub",
+    "stars": 4,
+    "text": "order blue kia bt receive brown howa aisa na kia kry quality achi he"
+   },
+   {
+    "name": "sadaf beauty hub",
+    "stars": 5,
+    "text": "same receive good quality"
+   },
+   {
+    "name": "Mano shopping center",
+    "stars": 4,
+    "text": "color black kha tha brown bhj dia"
+   }
+  ]
  },
  {
   "name": "HasbunAllah Wooden Wall Clock with Arabic Calligraphy & LED Light",
@@ -105,7 +178,29 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/1261-119-424182-product-4.jpeg"
   ],
   "variants": {},
-  "description": "Wooden wall clock with HasbunAllah Arabic calligraphy and LED light. Ghar ki sajawat ke liye khoobsurat Islamic decor piece."
+  "description": "Wooden wall clock with HasbunAllah Arabic calligraphy and LED light. Ghar ki sajawat ke liye khoobsurat Islamic decor piece.",
+  "review_texts": [
+   {
+    "name": "Apna Bazaar",
+    "stars": 5,
+    "text": "good customer happy"
+   },
+   {
+    "name": "Fashion Picks",
+    "stars": 5,
+    "text": "Mashallah same to same thi but size Thora chota tha"
+   },
+   {
+    "name": "Subhaniiiii",
+    "stars": 5,
+    "text": "this is good product customer satisfied"
+   },
+   {
+    "name": "Firoz shopping center",
+    "stars": 5,
+    "text": "bht hi ashi quality ka clock h customer bht khush hwa"
+   }
+  ]
  },
  {
   "name": "Janan & Zarar Gold Edition Unisex Woody Perfume Set 200ml",
@@ -123,7 +218,29 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/674-281-596692-product-3.jpeg"
   ],
   "variants": {},
-  "description": "Woody liquid long-lasting unisex perfume; package includes 2 perfumes, 200ml."
+  "description": "Woody liquid long-lasting unisex perfume; package includes 2 perfumes, 200ml.",
+  "review_texts": [
+   {
+    "name": "syeda ariza Fatima",
+    "stars": 5,
+    "text": "Very nice perfume"
+   },
+   {
+    "name": "collection by MYM",
+    "stars": 5,
+    "text": "very good"
+   },
+   {
+    "name": "SUNNY SHOPPING MALL",
+    "stars": 5,
+    "text": "Nice"
+   },
+   {
+    "name": "SUNNY SHOPPING MALL",
+    "stars": 5,
+    "text": "good"
+   }
+  ]
  },
  {
   "name": "Black Thermal Fleece Leg Warmers for Winter Warmth",
@@ -143,7 +260,19 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/2134-151-696466-product-6.webp"
   ],
   "variants": {},
-  "description": "Thermal fleece, plain, unisex, 2 pcs; package includes 2 leg warmers."
+  "description": "Thermal fleece, plain, unisex, 2 pcs; package includes 2 leg warmers.",
+  "review_texts": [
+   {
+    "name": "Ms,Store",
+    "stars": 5,
+    "text": "bohat achi Product ha"
+   },
+   {
+    "name": "Mehak Collections",
+    "stars": 5,
+    "text": "bht ache quilty h"
+   }
+  ]
  },
  {
   "name": "Black Iron Wardrobe Organizer with Wheels Shoe Rack",
@@ -162,7 +291,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/171-377-607094-product-1.jpg"
   ],
   "variants": {},
-  "description": "Iron wardrobe organizer with wheels/shoe rack, 1 pc, black."
+  "description": "Iron wardrobe organizer with wheels/shoe rack, 1 pc, black.",
+  "review_texts": [
+   {
+    "name": "prime store",
+    "stars": 4,
+    "text": "good product"
+   }
+  ]
  },
  {
   "name": "Ninja Style Black Fleece Zipper Hoodie for Men",
@@ -187,7 +323,29 @@ window.SHONIM_PRODUCTS = [
     "X-Large"
    ]
   },
-  "description": "Black polyester fleece, plain, hooded zipper hoodie, 1 pc."
+  "description": "Black polyester fleece, plain, hooded zipper hoodie, 1 pc.",
+  "review_texts": [
+   {
+    "name": "Atif Khan",
+    "stars": 5,
+    "text": "Bahuth achi product hy"
+   },
+   {
+    "name": "Azadar Hussain",
+    "stars": 5,
+    "text": "bacht achai quality ha jo dekai tha vo hai beja ha"
+   },
+   {
+    "name": "MH collection",
+    "stars": 5,
+    "text": "acha h customer ne tarif Ki hai"
+   },
+   {
+    "name": "health Gurad",
+    "stars": 5,
+    "text": "Achi Staff thk krey"
+   }
+  ]
  },
  {
   "name": "Men Fleece Printed Track Suit Grey Slim Fit Winter",
@@ -214,7 +372,29 @@ window.SHONIM_PRODUCTS = [
     "X-Large"
    ]
   },
-  "description": "Grey fleece printed 2-piece zipper track suit with collar."
+  "description": "Grey fleece printed 2-piece zipper track suit with collar.",
+  "review_texts": [
+   {
+    "name": "Dailyshop1",
+    "stars": 5,
+    "text": "Bahot Achi Quality hai mein to Ap ko recommend karta ho"
+   },
+   {
+    "name": "Blush Bloom Finds",
+    "stars": 5,
+    "text": "Good quality highly recommend"
+   },
+   {
+    "name": "Mehar G online shopping point",
+    "stars": 5,
+    "text": "Iska size change krna hy kesy ho ga"
+   },
+   {
+    "name": "begal",
+    "stars": 5,
+    "text": "good delivery hogeya"
+   }
+  ]
  },
  {
   "name": "Navy Gold Fleece Track Suit for Men Winter Slim Fit",
@@ -239,7 +419,29 @@ window.SHONIM_PRODUCTS = [
     "X-Large"
    ]
   },
-  "description": "Blue fleece embroidered 2-piece zipper track suit."
+  "description": "Blue fleece embroidered 2-piece zipper track suit.",
+  "review_texts": [
+   {
+    "name": "Asabi qoun shop",
+    "stars": 5,
+    "text": "boht achi quality hy"
+   },
+   {
+    "name": "TIGER ONLINE SHOPPING POINT",
+    "stars": 4,
+    "text": "customer satisfied"
+   },
+   {
+    "name": "Online Bazar",
+    "stars": 5,
+    "text": "size Galt beja he"
+   },
+   {
+    "name": "ALAM",
+    "stars": 5,
+    "text": "2X SIZE AVAILABLE KRY URGENT OR THORI QUALITY BEHTAR KRY PLEASE"
+   }
+  ]
  },
  {
   "name": "Janan Gold and Wasim Akram 502 Perfume Buy 1 Get 1 Free",
@@ -275,7 +477,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/3428-86-MZ3428200063AAWE-781203001-product-5.webp"
   ],
   "variants": {},
-  "description": "Bluetooth 5.2, long battery, fast charge, smart touch, black; battery 500, call time 95h, standby 48."
+  "description": "Bluetooth 5.2, long battery, fast charge, smart touch, black; battery 500, call time 95h, standby 48.",
+  "review_texts": [
+   {
+    "name": "Noma Meo",
+    "stars": 5,
+    "text": "product achi nhi tha"
+   }
+  ]
  },
  {
   "name": "Pro 2 ANC Wireless Earbuds Touch Control Type-C",
@@ -295,7 +504,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/3369-86-MZ3369200011ADMT-773920001-product-6.webp"
   ],
   "variants": {},
-  "description": "ABS, Bluetooth 5, ANC, white; package: earbuds + cable + box + ear tips; battery 450."
+  "description": "ABS, Bluetooth 5, ANC, white; package: earbuds + cable + box + ear tips; battery 450.",
+  "review_texts": [
+   {
+    "name": "kaleem ullah",
+    "stars": 5,
+    "text": "bhut achi mashallah"
+   }
+  ]
  },
  {
   "name": "D20 Bluetooth Smart Watch Men Waterproof Sport Fitness",
@@ -319,7 +535,14 @@ window.SHONIM_PRODUCTS = [
     "Multicolor"
    ]
   },
-  "description": "ABS, Bluetooth 4.2, long battery, voice feature; package: 1 smart watch."
+  "description": "ABS, Bluetooth 4.2, long battery, voice feature; package: 1 smart watch.",
+  "review_texts": [
+   {
+    "name": "Aman collection49",
+    "stars": 5,
+    "text": "good"
+   }
+  ]
  },
  {
   "name": "Ultra 3 Smart Watch Straps Combo with Arabic Aura Watch",
@@ -430,7 +653,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/3571-120-MZ3571200002ZESE-780457001-product-2.webp"
   ],
   "variants": {},
-  "description": "Stainless electric kettle, 1500ml capacity, silver, 1 pc."
+  "description": "Stainless electric kettle, 1500ml capacity, silver, 1 pc.",
+  "review_texts": [
+   {
+    "name": "Naveed azhar Arain",
+    "stars": 5,
+    "text": "best Quality ha customer feed back axha ha"
+   }
+  ]
  },
  {
   "name": "Rechargeable Coffee Beater",
@@ -473,7 +703,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/3369-120-MZ3369200012ADMT-774148001-product-6.webp"
   ],
   "variants": {},
-  "description": "ABS portable rechargeable 6-blade juicer blender, 380ml, purple."
+  "description": "ABS portable rechargeable 6-blade juicer blender, 380ml, purple.",
+  "review_texts": [
+   {
+    "name": "A A Store",
+    "stars": 5,
+    "text": "delever10 din bad hua"
+   }
+  ]
  },
  {
   "name": "Digital Kitchen Scale SF-400 White Boxed Packaging",
@@ -1175,7 +1412,19 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/1408-287-565372-product-1.webp"
   ],
   "variants": {},
-  "description": "Cream 2-in-1 skincare bundle; package includes 1x Body Lotion, 1x Facial Cleanser. Patch test recommended."
+  "description": "Cream 2-in-1 skincare bundle; package includes 1x Body Lotion, 1x Facial Cleanser. Patch test recommended.",
+  "review_texts": [
+   {
+    "name": "Rukhsana Kousar",
+    "stars": 5,
+    "text": "good price for everything done"
+   },
+   {
+    "name": "Shopping store",
+    "stars": 5,
+    "text": "nice products Clint is satisfied"
+   }
+  ]
  },
  {
   "name": "Janan Gold Edition Eau de Parfum 100ml for Men",
@@ -1228,7 +1477,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/1347-281-MZ1347200854CNCS-783993001-product-7.webp"
   ],
   "variants": {},
-  "description": "Unisex liquid perfume set. Package: 5 x Perfume."
+  "description": "Unisex liquid perfume set. Package: 5 x Perfume.",
+  "review_texts": [
+   {
+    "name": "online shopping",
+    "stars": 5,
+    "text": "Bht achi thi product"
+   }
+  ]
  },
  {
   "name": "Long Lasting Fragrance Perfume",
@@ -1262,7 +1518,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/221-281-664939-product-3.webp"
   ],
   "variants": {},
-  "description": "Unisex pocket perfume set, lavender/citrus notes (lavender, lemon, peppermint, sweet orange, orange blossom), multicolor, long lasting. Package: 5 x Pocket Perfume."
+  "description": "Unisex pocket perfume set, lavender/citrus notes (lavender, lemon, peppermint, sweet orange, orange blossom), multicolor, long lasting. Package: 5 x Pocket Perfume.",
+  "review_texts": [
+   {
+    "name": "Rabia Mughal",
+    "stars": 5,
+    "text": "bht zbrdst lkn aik perfume toti hoi the bki fragrance bht zbrdst osm or thori Price km krn na"
+   }
+  ]
  },
  {
   "name": "Niacinamide Serum 30ml Skin Brightening & Pore Minimizer",
@@ -1278,7 +1541,29 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/199-256-289090-product-2.jpeg"
   ],
   "variants": {},
-  "description": "Niacinamide skin brightening serum, 30ml, liquid, white. Evens skin tone, hydration boost, gentle/non-irritating. Package: 1 x Serum."
+  "description": "Niacinamide skin brightening serum, 30ml, liquid, white. Evens skin tone, hydration boost, gentle/non-irritating. Package: 1 x Serum.",
+  "review_texts": [
+   {
+    "name": "Naaz Collection",
+    "stars": 5,
+    "text": "serum toots hua nikla he"
+   },
+   {
+    "name": "Naaz Collection",
+    "stars": 5,
+    "text": "serum ki bottle completely khalii he serum khrab bhja gya he"
+   },
+   {
+    "name": "zarri",
+    "stars": 5,
+    "text": "bhot achi products hn coustmr ko bhot psnd aya"
+   },
+   {
+    "name": "Rashid NAZIR",
+    "stars": 5,
+    "text": "niacinamide ka serum nhi bhej apne boht glt baat h ye apko vohi chez bhejni chye thi Jo order ki h"
+   }
+  ]
  },
  {
   "name": "Premium Sunscreen SPF 60 UVA/UVB for All Skin Types",
@@ -1294,7 +1579,29 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/1004-77-340984-product-2.jpg"
   ],
   "variants": {},
-  "description": "SPF 60 UVA/UVB sunscreen for all skin types, non-greasy. Package: 1 x Sunscreen."
+  "description": "SPF 60 UVA/UVB sunscreen for all skin types, non-greasy. Package: 1 x Sunscreen.",
+  "review_texts": [
+   {
+    "name": "markaz",
+    "stars": 5,
+    "text": "Its very amazing product"
+   },
+   {
+    "name": "Sj cosmetic",
+    "stars": 4,
+    "text": "sunblock acha h zra fresh piece bheja kren"
+   },
+   {
+    "name": "cosmetics",
+    "stars": 5,
+    "text": "cheez to achi hai lakin chota bohut hai"
+   },
+   {
+    "name": "Neelam Collection",
+    "stars": 4,
+    "text": "Product acha hai or white cast bhi nahi hai or na he oily hai bilkul light Hai mujhe bohot Pasand aya or customer ko bhi bohot Pasand aya tha I recommend it 03450207564 is my number mere pass har cheez mojood hai bacho se lekar baro , house stuff ,makeup etc in wholesale prices and in good quality"
+   }
+  ]
  },
  {
   "name": "3-in-1 Makeup Set for Pakistani Women - Premium Quality foundation with natural shade for flawless coverage - Durable highlighter with 3D diamond finish for long-lasting glow - Stylish rose-tinted lip & cheek stain for a unified look - New Arrival set perfect for regular use and special occasions - Best price in Pakistan for professional-grade makeup - Includes 1 x Foundation, 1 x Highlighter, 1 x Tint",
@@ -1312,7 +1619,29 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/199-43754-239443-product-4.jpeg"
   ],
   "variants": {},
-  "description": "3-in-1 makeup set, liquid. Foundation shade natural. Package: 1 x Foundation, 1 x Highlighter, 1 x Tint."
+  "description": "3-in-1 makeup set, liquid. Foundation shade natural. Package: 1 x Foundation, 1 x Highlighter, 1 x Tint.",
+  "review_texts": [
+   {
+    "name": "Organic carepk",
+    "stars": 5,
+    "text": "coustmer satisfied same product receive"
+   },
+   {
+    "name": "Mahi Bazar",
+    "stars": 5,
+    "text": "good product customer satisfied"
+   },
+   {
+    "name": "NA collection",
+    "stars": 5,
+    "text": "Many ya 3rd Time order kia its really good"
+   },
+   {
+    "name": "Saba Collection 03243465481",
+    "stars": 5,
+    "text": "highly recommended"
+   }
+  ]
  },
  {
   "name": "Just Amna Hair Growth Oil for All Hair Types",
@@ -1330,7 +1659,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/1004-55-681080-product-4.webp"
   ],
   "variants": {},
-  "description": "Hair growth oil for all hair types. Hair growth/thickness, damaged & normal hair care, anti-dandruff, anti-hair fall. Package: 1 x Hair Oil."
+  "description": "Hair growth oil for all hair types. Hair growth/thickness, damaged & normal hair care, anti-dandruff, anti-hair fall. Package: 1 x Hair Oil.",
+  "review_texts": [
+   {
+    "name": "Lama and Legacy",
+    "stars": 5,
+    "text": "product are completely defferent"
+   }
+  ]
  },
  {
   "name": "Flawless Trimmer , Dry Shave, Wet, Cordless, Rechargeable, Self-Sharpening, Pop-Up Trimmer Women's Eyebrows Hair Trimmer",
@@ -1346,7 +1682,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/1177-49-754358-product-2.webp"
   ],
   "variants": {},
-  "description": "Women's eyebrows hair trimmer, metal. Dry/wet shave, cordless, rechargeable, self-sharpening, pop-up trimmer. Package: 1 x Eyebrows Hair Trimmer."
+  "description": "Women's eyebrows hair trimmer, metal. Dry/wet shave, cordless, rechargeable, self-sharpening, pop-up trimmer. Package: 1 x Eyebrows Hair Trimmer.",
+  "review_texts": [
+   {
+    "name": "MS ONLINE SHOPPING",
+    "stars": 5,
+    "text": "Mashallah bohat achi product ha bs price ziyada ha but product is so good"
+   }
+  ]
  },
  {
   "name": "2 Liter Fast Boil Electric Kettle Stainless Steel",
@@ -1365,7 +1708,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/674-120-659616-product-5.webp"
   ],
   "variants": {},
-  "description": "Stainless steel, 1 Pc, fast boil, capacity 2 Liters. Package includes: 1 x Electric Kettle."
+  "description": "Stainless steel, 1 Pc, fast boil, capacity 2 Liters. Package includes: 1 x Electric Kettle.",
+  "review_texts": [
+   {
+    "name": "Sajjad online seller",
+    "stars": 5,
+    "text": "sir allhumdllah best"
+   }
+  ]
  },
  {
   "name": "16 in 1 Multifunctional Vegetable Slicer & Chopper Set Box",
@@ -1482,7 +1832,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/2278-60-MZ2278203740AITS-781298011-product-1.webp"
   ],
   "variants": {},
-  "description": "Cotton patchwork double bed, 3 Pcs. Package includes: 1 x Bedsheet (90x95 Inches), 2 x Pillow Covers (19x29 Inches)."
+  "description": "Cotton patchwork double bed, 3 Pcs. Package includes: 1 x Bedsheet (90x95 Inches), 2 x Pillow Covers (19x29 Inches).",
+  "review_texts": [
+   {
+    "name": "Ramal Rida bussiness",
+    "stars": 5,
+    "text": "cotton to ni hy bedsheet mix kpra hy lawn cotton mix wasy achi hy bt kpry k issue hy Thora"
+   }
+  ]
  },
  {
   "name": "Islamic Verse Design Wall Frame",
@@ -1499,7 +1856,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/3598-275-MZ3598200010DOTZ-783627001-product-3.webp"
   ],
   "variants": {},
-  "description": "MDF wood, 9 Pcs, Islamic Verse Design, color Multicolor, length 8 Inches, height 11 Inches. Package includes: 9 x Wall Frame."
+  "description": "MDF wood, 9 Pcs, Islamic Verse Design, color Multicolor, length 8 Inches, height 11 Inches. Package includes: 9 x Wall Frame.",
+  "review_texts": [
+   {
+    "name": "budget finds",
+    "stars": 5,
+    "text": "good product"
+   }
+  ]
  },
  {
   "name": "Blue Quilted Micro Double Bed Mattress Cover",
@@ -1515,7 +1879,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/1600-106-653891-product-1.webp"
   ],
   "variants": {},
-  "description": "Micro fabric, plain, quilted, double bed, 1 Pc, color Blue, 72x78 Inches. Package includes: 1 x Mattress Cover."
+  "description": "Micro fabric, plain, quilted, double bed, 1 Pc, color Blue, 72x78 Inches. Package includes: 1 x Mattress Cover.",
+  "review_texts": [
+   {
+    "name": "one line shopping",
+    "stars": 5,
+    "text": "best"
+   }
+  ]
  },
  {
   "name": "3D Panel Fleece Embossed Double Bed Blanket",
@@ -1532,7 +1903,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/1473-94-MZ1473207355MYBDLN-761382001-product-3.webp"
   ],
   "variants": {},
-  "description": "Fleece embossed double bed blanket, 1 Pc, 90x90 Inches, Irani 4 Border / 3D Panel. Package includes: 1 x Blanket."
+  "description": "Fleece embossed double bed blanket, 1 Pc, 90x90 Inches, Irani 4 Border / 3D Panel. Package includes: 1 x Blanket.",
+  "review_texts": [
+   {
+    "name": "one line shopping",
+    "stars": 5,
+    "text": "best blanket"
+   }
+  ]
  },
  {
   "name": "7-in-1 Ultra Smartwatch with 5 Straps & Bluetooth 5",
@@ -1549,7 +1927,19 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/199-87-665228-product-3.webp"
   ],
   "variants": {},
-  "description": "Metal and silicone smartwatch, Bluetooth 5, health and fitness tracking, notifications, voice assistant and customizable watch faces. Colors listed: Black, Green, Orange, Pink, Beige. Package includes 1 x Smart Watch, interchangeable straps, charger, manual and earbuds."
+  "description": "Metal and silicone smartwatch, Bluetooth 5, health and fitness tracking, notifications, voice assistant and customizable watch faces. Colors listed: Black, Green, Orange, Pink, Beige. Package includes 1 x Smart Watch, interchangeable straps, charger, manual and earbuds.",
+  "review_texts": [
+   {
+    "name": "AS Collection",
+    "stars": 4,
+    "text": "The packing was bad, but the Watch was good, please improve the packing"
+   },
+   {
+    "name": "shopping spot pk",
+    "stars": 4,
+    "text": "it is good but the packaging is very nice but not nice"
+   }
+  ]
  },
  {
   "name": "1 Smart Watch",
@@ -1566,7 +1956,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/199-87-MZ19900000152RAAS-product-3.webp"
   ],
   "variants": {},
-  "description": "Metal and silicone smart watch, Bluetooth 5, compatible with all Android devices, orange color, 8 hours standby time. Package includes 1 x Smart Watch, 1 x Watch, charger, box and manual."
+  "description": "Metal and silicone smart watch, Bluetooth 5, compatible with all Android devices, orange color, 8 hours standby time. Package includes 1 x Smart Watch, 1 x Watch, charger, box and manual.",
+  "review_texts": [
+   {
+    "name": "goutam store",
+    "stars": 5,
+    "text": "good"
+   }
+  ]
  },
  {
   "name": "Premium Pro 2 Earbuds – Clear Sound & Wireless Connectivity",
@@ -1586,7 +1983,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/2275-86-MZ2275200227TDST-762327001-product-6.webp"
   ],
   "variants": {},
-  "description": "ABS plastic wireless earbuds, Bluetooth 5.3, long-lasting battery with fast charge, noise cancellation, smart clear voice and super bass, black. Battery capacity 360 mAh, call time 5 hours, standby 24 hours. Package includes 1 x Earbuds."
+  "description": "ABS plastic wireless earbuds, Bluetooth 5.3, long-lasting battery with fast charge, noise cancellation, smart clear voice and super bass, black. Battery capacity 360 mAh, call time 5 hours, standby 24 hours. Package includes 1 x Earbuds.",
+  "review_texts": [
+   {
+    "name": "Muhammad Waleed",
+    "stars": 5,
+    "text": "customer ko Product same to same nhi Mili he aur earbud ki sound quality bhi low he"
+   }
+  ]
  },
  {
   "name": "Buy earbuds with ear hooks Online at Best Price in Pakistan",
@@ -1604,7 +2008,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/2592-86-MZ2592200055KNBD-763132001-product-4.webp"
   ],
   "variants": {},
-  "description": "ABS plastic Bluetooth earbuds with ear hooks, Bluetooth 4.2, black, call time 12 hours and standby time 18 hours. Package includes 1 x Earbuds."
+  "description": "ABS plastic Bluetooth earbuds with ear hooks, Bluetooth 4.2, black, call time 12 hours and standby time 18 hours. Package includes 1 x Earbuds.",
+  "review_texts": [
+   {
+    "name": "HS STORE KARACHI",
+    "stars": 5,
+    "text": "ye customer tak nh pohncha h abi tak why"
+   }
+  ]
  },
  {
   "name": "K12 Portable Bluetooth Karaoke Speaker with Wireless Microphone | Colorful LED Speaker for Singing, Parties & Home Entertainment",
@@ -1642,7 +2053,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/2674-90-MZ2674200159OKS-762343001-product-3.webp"
   ],
   "variants": {},
-  "description": "ABS plastic 60W multifunction fast charging data cable kit with storage case, Type C charging port, black. Package includes 1 x Charging Cable."
+  "description": "ABS plastic 60W multifunction fast charging data cable kit with storage case, Type C charging port, black. Package includes 1 x Charging Cable.",
+  "review_texts": [
+   {
+    "name": "Do and Dew",
+    "stars": 5,
+    "text": "very good and recommended"
+   }
+  ]
  },
  {
   "name": "360° Rotating Vacuum Adsorption Magnetic Phone Holder | Strong Magnetic Car & Desk Mount | Universal Smartphone Bracket with Metal Ring | Premium Adjustable Mobile Stand",
@@ -1709,7 +2127,14 @@ window.SHONIM_PRODUCTS = [
     "X-Large"
    ]
   },
-  "description": "Men's plain cotton fleece hooded-neck hoodie, 1 pc. Shirt length 29 in, chest 42 in, shoulder 18 in, arm length 25 in. Package includes 1 x Hoodie."
+  "description": "Men's plain cotton fleece hooded-neck hoodie, 1 pc. Shirt length 29 in, chest 42 in, shoulder 18 in, arm length 25 in. Package includes 1 x Hoodie.",
+  "review_texts": [
+   {
+    "name": "Mimi store",
+    "stars": 5,
+    "text": "Nice quality"
+   }
+  ]
  },
  {
   "name": "2 Pcs Fleece Printed Hoodie Track Suit",
@@ -1727,7 +2152,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/3743-167-MZ3743200002UNCE-786778001-product-4.webp"
   ],
   "variants": {},
-  "description": "Printed fleece hooded-neck 2 pcs track suit. Package includes 1 x Hoodie Track Suit."
+  "description": "Printed fleece hooded-neck 2 pcs track suit. Package includes 1 x Hoodie Track Suit.",
+  "review_texts": [
+   {
+    "name": "kamran maqsood",
+    "stars": 5,
+    "text": "quality zabardast delivery on time recomended"
+   }
+  ]
  },
  {
   "name": "Men’s Unstitched Wool Plain Suit",
@@ -1759,7 +2191,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/1176-2-710777-product-2.webp"
   ],
   "variants": {},
-  "description": "Women's 3 pcs maroon cotton lawn suit: printed shirt, plain trouser, printed dupatta. Each cutting 2.5 gazz. Package includes 1 x Shirt, 1 x Trouser, 1 x Dupatta. Button not included."
+  "description": "Women's 3 pcs maroon cotton lawn suit: printed shirt, plain trouser, printed dupatta. Each cutting 2.5 gazz. Package includes 1 x Shirt, 1 x Trouser, 1 x Dupatta. Button not included.",
+  "review_texts": [
+   {
+    "name": "Baba Gani Store",
+    "stars": 5,
+    "text": "they sent the same as show the picture client so"
+   }
+  ]
  },
  {
   "name": "2 Pcs Women's Stitched Grip Plain Co-Ord Set",
@@ -1778,7 +2217,14 @@ window.SHONIM_PRODUCTS = [
     "Standard Size"
    ]
   },
-  "description": "Women's stitched plain grip 2 pcs co-ord set, round neck. Shirt length 40 in, chest 21 in; trouser length 39 in, waist 30 in. Package includes 1 x Co-ord Set."
+  "description": "Women's stitched plain grip 2 pcs co-ord set, round neck. Shirt length 40 in, chest 21 in; trouser length 39 in, waist 30 in. Package includes 1 x Co-ord Set.",
+  "review_texts": [
+   {
+    "name": "Zeenia Shk",
+    "stars": 5,
+    "text": "iss kapre ki quality waisi nahi hai jaisi picture mein dikhai Gai th"
+   }
+  ]
  },
  {
   "name": "Women's Pashmina Wool Printed Shawl Flower (Zink)",
@@ -1794,7 +2240,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/2664-26-MZ2664200139RKSS-784593001-product-2.webp"
   ],
   "variants": {},
-  "description": "Women's printed pashmina wool shawl, multicolor. Length 2.5 gazz, width 1.25 gazz. Package includes 1 x Shawl."
+  "description": "Women's printed pashmina wool shawl, multicolor. Length 2.5 gazz, width 1.25 gazz. Package includes 1 x Shawl.",
+  "review_texts": [
+   {
+    "name": "madiha TANZEEL",
+    "stars": 5,
+    "text": "customer ko Pasand aya"
+   }
+  ]
  },
  {
   "name": "Black Camel Comfort Skechers X06-Black",
@@ -1820,7 +2273,14 @@ window.SHONIM_PRODUCTS = [
     "45"
    ]
   },
-  "description": "Plain EVA comfort shoes with soft memory foam, size chart attached. Package includes 1 x Skechers."
+  "description": "Plain EVA comfort shoes with soft memory foam, size chart attached. Package includes 1 x Skechers.",
+  "review_texts": [
+   {
+    "name": "Jasim Ullah",
+    "stars": 5,
+    "text": "Product quality is very good Shoes are comfortable and beautiful Delivery was also good I am satisfied with my purchase"
+   }
+  ]
  },
  {
   "name": "Black YSL-Style Fancy Women's Rexine Heels Size 6-11",
@@ -1846,7 +2306,14 @@ window.SHONIM_PRODUCTS = [
     "11"
    ]
   },
-  "description": "Women's fancy plain black rexine heels, size chart attached. Package includes 1 x Heels."
+  "description": "Women's fancy plain black rexine heels, size chart attached. Package includes 1 x Heels.",
+  "review_texts": [
+   {
+    "name": "supplier",
+    "stars": 5,
+    "text": "nice"
+   }
+  ]
  },
  {
   "name": "Women's Leather Embroidered Hand Bag Without Keychain",
@@ -1861,7 +2328,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/1454-39-MZ1454200688SHAH-772670001-product-1.webp"
   ],
   "variants": {},
-  "description": "Women's multicolor embroidered leather top-handle hand bag, 1 pc, length 3 in, width 7 in. Package includes 1 x Hand Bag (without keychain)."
+  "description": "Women's multicolor embroidered leather top-handle hand bag, 1 pc, length 3 in, width 7 in. Package includes 1 x Hand Bag (without keychain).",
+  "review_texts": [
+   {
+    "name": "Shopora Store",
+    "stars": 5,
+    "text": "good"
+   }
+  ]
  },
  {
   "name": "High Quality Shoulder Bag 3pcs Set For Girls",
@@ -1876,7 +2350,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/1598-37-752684-product-1.webp"
   ],
   "variants": {},
-  "description": "Women's plain pink leather 3 pcs shoulder bag set. Package includes 1 x Shoulder Bag."
+  "description": "Women's plain pink leather 3 pcs shoulder bag set. Package includes 1 x Shoulder Bag.",
+  "review_texts": [
+   {
+    "name": "ehlyenoor",
+    "stars": 5,
+    "text": "jo dekheya tha wo nhi bejha pta nhi ada q karty ho ap log ye kia tareqa hy jo pick lgaty ho wahin bejha Karo asy castmmar bagh jaty hy"
+   }
+  ]
  },
  {
   "name": "600ML Silicone Folding Water Bottle | Portable Collapsible Travel Bottle with Strap | Reusable Space Saving Water Bottle for Gym, Travel, School & Outdoor",
@@ -1980,7 +2461,29 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/674-394-565366-product-6.jpg"
   ],
   "variants": {},
-  "description": "Plastic rechargeable infrared hand-sensor flying helicopter toy with LED light, gyroscope balance and collision/power-off protection, for ages 1-12. Package includes 1 x hand sensor toy."
+  "description": "Plastic rechargeable infrared hand-sensor flying helicopter toy with LED light, gyroscope balance and collision/power-off protection, for ages 1-12. Package includes 1 x hand sensor toy.",
+  "review_texts": [
+   {
+    "name": "Salman",
+    "stars": 5,
+    "text": "both acha ha best"
+   },
+   {
+    "name": "Zohyanz",
+    "stars": 5,
+    "text": "success fully parcel costumer ko receive ho gaya"
+   },
+   {
+    "name": "online shopping Dukan",
+    "stars": 5,
+    "text": "good quality"
+   },
+   {
+    "name": "skin care oriflame",
+    "stars": 5,
+    "text": "good product"
+   }
+  ]
  },
  {
   "name": "Digital Tally Counter Multicolor Plastic Pack of 1",
@@ -2002,7 +2505,24 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/674-82-534474-product-8.jpg"
   ],
   "variants": {},
-  "description": "Plastic digital tally/tasbeeh counter, pack of 1, random multicolor dispatched. Package includes 1 x digital tally counter."
+  "description": "Plastic digital tally/tasbeeh counter, pack of 1, random multicolor dispatched. Package includes 1 x digital tally counter.",
+  "review_texts": [
+   {
+    "name": "online store",
+    "stars": 5,
+    "text": "zbrdsat ai tsbeeh"
+   },
+   {
+    "name": "trust shop",
+    "stars": 5,
+    "text": "costmer satisfied"
+   },
+   {
+    "name": "AL-Tehreem Collections",
+    "stars": 4,
+    "text": "Color change tha"
+   }
+  ]
  },
  {
   "name": "Men's Comfort Fit Strap Watch",
@@ -2029,7 +2549,14 @@ window.SHONIM_PRODUCTS = [
     "Multicolor"
    ]
   },
-  "description": "Men's stainless steel round-case chain watch with comfort-fit strap for daily wear, 1 pc. Package includes 1 x chain watch."
+  "description": "Men's stainless steel round-case chain watch with comfort-fit strap for daily wear, 1 pc. Package includes 1 x chain watch.",
+  "review_texts": [
+   {
+    "name": "seller business",
+    "stars": 5,
+    "text": "so good"
+   }
+  ]
  },
  {
   "name": "Golden Pearl Bangle for Girls Elegant Wedding Jewelry",
@@ -2045,7 +2572,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/2448-78-720880-product-2.webp"
   ],
   "variants": {},
-  "description": "Metal silver-plated crystal/pearl kara bangle for women, white stone color, unique design. Package includes 2 x kara bangle."
+  "description": "Metal silver-plated crystal/pearl kara bangle for women, white stone color, unique design. Package includes 2 x kara bangle.",
+  "review_texts": [
+   {
+    "name": "Haya collection",
+    "stars": 5,
+    "text": "bohat achi lagi buyer ko bohat pasand aya ha"
+   }
+  ]
  },
  {
   "name": "Fast Charging USB Power Adapter – Universal Wall Charger",
@@ -2062,7 +2596,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/2674-90-MZ2674200186OKS-774528001-product-3.webp"
   ],
   "variants": {},
-  "description": "ABS plastic 3-in-1 fast charging wall adapter, Type-C port, 65W as listed; package includes 1x power adapter."
+  "description": "ABS plastic 3-in-1 fast charging wall adapter, Type-C port, 65W as listed; package includes 1x power adapter.",
+  "review_texts": [
+   {
+    "name": "CartivoX",
+    "stars": 5,
+    "text": "charger quality and your service is good but ai made pics na lgya krin original pics ka istemal kya krin"
+   }
+  ]
  },
  {
   "name": "Umrah Saving Box",
@@ -2081,7 +2622,14 @@ window.SHONIM_PRODUCTS = [
    "https://static.markaz.app/pakistan/products/2448-122-MZ2448200075TQBS-785790001-product-5.webp"
   ],
   "variants": {},
-  "description": "Wooden Umrah saving box, golden, 6x6x6 cm as listed; package includes 1x saving box."
+  "description": "Wooden Umrah saving box, golden, 6x6x6 cm as listed; package includes 1x saving box.",
+  "review_texts": [
+   {
+    "name": "ubaidghumman",
+    "stars": 5,
+    "text": "box ki quality ek had tak theek hai magar yah Koi alfiya h u lagaye bagair tikta Nahin -"
+   }
+  ]
  },
  {
   "name": "Men Grey Black Royal Crest Hoodie Track Suit Winter Fleece",
