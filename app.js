@@ -71,7 +71,7 @@
       (p.rating ? '<p class="reviews-summary">' + stars(p.rating) + " <strong>" + p.rating + " / 5</strong>" +
         (p.reviews ? " · " + Number(p.reviews).toLocaleString("en-PK") + " reviews" : "") + "</p>" : "") +
       '<div class="review-list">' + cards + "</div>" +
-      '<p class="reviews-note">Ye reviews is product ke verified Markaz customers ke hain.</p></section>';
+      '</section>';
   }
   function badgeHTML(p) {
     if (p.sold) return '<span class="badge"><i class="fa-solid fa-fire" aria-hidden="true"></i> ' + p.sold + " sold this month</span>";
