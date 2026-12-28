@@ -96,6 +96,48 @@
         "</div>" +
       "</div></article>";
   }
+  /* Free-delivery bundle prompt (2026-12-27): exact remaining amount on the
+     product page + one well-rated add-on that crosses Rs 2,999. */
+  function bundleHTML(p) {
+    if (p.price >= FREE_DELIVERY_THRESHOLD) {
+      return '<div class="pd-bundle pd-bundle-free"><p><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Is product par delivery <strong>FREE</strong> hai (Rs 2,999+ order).</p></div>';
+    }
+    var gap = FREE_DELIVERY_THRESHOLD - p.price;
+    var pct = Math.min(100, Math.round(p.price / FREE_DELIVERY_THRESHOLD * 100));
+    var html = '<div class="pd-bundle"><p><i class="fa-solid fa-truck-fast" aria-hidden="true"></i> Sirf <strong>' + fmt(gap) +
+      '</strong> aur add karein aur delivery <strong>FREE</strong> payein.</p>' +
+      '<div class="fd-bar" role="progressbar" aria-label="Free delivery progress" aria-valuemin="0" aria-valuemax="2999" aria-valuenow="' + p.price + '">' +
+      '<div class="fd-fill" style="width:' + pct + '%"></div></div>';
+    if (gap <= 1600) {
+      var addon = null, best = Infinity;
+      var winter = { "Men's Fashion": 1, "Women's Fashion": 1, "Fashion Accessories": 1, "Bedding": 1 };
+      function genderOf(n) {
+        n = n.toLowerCase();
+        if (/women|ladies|girls/.test(n)) return "w";
+        if (/\bmen\b|mens|for men/.test(n)) return "m";
+        return "";
+      }
+      var pGender = genderOf(p.name);
+      PRODUCTS.forEach(function (x) {
+        if (x.code === p.code || x.price < gap || x.price > gap + 900 || !x.rating || x.rating < 4.3) return;
+        var score = (x.price - gap) - (x.rating - 4.3) * 400;
+        if (x.category === p.category) score -= 900;
+        else if (winter[p.category] && winter[x.category]) score -= 600;
+        var g = genderOf(x.name);
+        if (g && pGender && g !== pGender) score += 800;
+        if (score < best) { best = score; addon = x; }
+      });
+      if (addon) {
+        html += '<a class="pd-addon" href="' + productUrl(addon.code) + '">' +
+          '<img src="' + esc(addon.images[0]) + '" alt="' + esc(addon.name) + '" loading="lazy" referrerpolicy="no-referrer">' +
+          '<span class="pd-addon-text"><small>FREE delivery ke liye ye bhi add karein</small>' +
+          '<strong>' + esc(addon.name) + '</strong>' +
+          '<small>' + fmt(addon.price) + ' · Dono mila kar ' + fmt(p.price + addon.price) + ' — delivery FREE</small></span>' +
+          '<i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>';
+      }
+    }
+    return html + "</div>";
+  }
 
   /* ---------- Toast ---------- */
   var toastTimer = null;
@@ -355,6 +397,7 @@
           "</div>" +
           '<p class="pd-price">' + fmt(p.price) + "</p>" +
           '<p class="pd-cod"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> Cash on Delivery available — payment product milne par.</p>' +
+          bundleHTML(p) +
           variantHTML +
           '<div class="qty-row"><span>Quantity</span><div class="qty-ctrl">' +
             '<button id="pdMinus" aria-label="Decrease quantity"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>' +
