@@ -110,7 +110,7 @@
 <g:condition>new</g:condition>
 <g:brand>ShoNim Choices</g:brand>
 <g:product_type>Home Essentials</g:product_type>
-<g:shipping>PK::Standard:130.00 PKR</g:shipping>
+<g:shipping>PK::Standard:0.00 PKR</g:shipping>
 <g:identifier_exists>no</g:identifier_exists>
 </item>
 <item>
@@ -222,7 +222,7 @@
 <g:condition>new</g:condition>
 <g:brand>ShoNim Choices</g:brand>
 <g:product_type>Electronics</g:product_type>
-<g:shipping>PK::Standard:130.00 PKR</g:shipping>
+<g:shipping>PK::Standard:0.00 PKR</g:shipping>
 <g:identifier_exists>no</g:identifier_exists>
 </item>
 <item>
@@ -250,7 +250,7 @@
 <g:condition>new</g:condition>
 <g:brand>ShoNim Choices</g:brand>
 <g:product_type>Electronics</g:product_type>
-<g:shipping>PK::Standard:130.00 PKR</g:shipping>
+<g:shipping>PK::Standard:0.00 PKR</g:shipping>
 <g:identifier_exists>no</g:identifier_exists>
 </item>
 <item>
@@ -390,7 +390,7 @@
 <g:condition>new</g:condition>
 <g:brand>ShoNim Choices</g:brand>
 <g:product_type>Beauty &amp; Care</g:product_type>
-<g:shipping>PK::Standard:130.00 PKR</g:shipping>
+<g:shipping>PK::Standard:0.00 PKR</g:shipping>
 <g:identifier_exists>no</g:identifier_exists>
 </item>
 <item>
@@ -432,7 +432,7 @@
 <g:condition>new</g:condition>
 <g:brand>ShoNim Choices</g:brand>
 <g:product_type>Perfumes</g:product_type>
-<g:shipping>PK::Standard:130.00 PKR</g:shipping>
+<g:shipping>PK::Standard:0.00 PKR</g:shipping>
 <g:identifier_exists>no</g:identifier_exists>
 </item>
 <item>
@@ -796,7 +796,7 @@
 <g:condition>new</g:condition>
 <g:brand>ShoNim Choices</g:brand>
 <g:product_type>Women's Fashion</g:product_type>
-<g:shipping>PK::Standard:130.00 PKR</g:shipping>
+<g:shipping>PK::Standard:0.00 PKR</g:shipping>
 <g:identifier_exists>no</g:identifier_exists>
 </item>
 <item>
@@ -1034,7 +1034,7 @@
 <g:condition>new</g:condition>
 <g:brand>ShoNim Choices</g:brand>
 <g:product_type>Home Essentials</g:product_type>
-<g:shipping>PK::Standard:130.00 PKR</g:shipping>
+<g:shipping>PK::Standard:0.00 PKR</g:shipping>
 <g:identifier_exists>no</g:identifier_exists>
 </item>
 <item>
@@ -1090,7 +1090,7 @@
 <g:condition>new</g:condition>
 <g:brand>ShoNim Choices</g:brand>
 <g:product_type>Bedding</g:product_type>
-<g:shipping>PK::Standard:130.00 PKR</g:shipping>
+<g:shipping>PK::Standard:0.00 PKR</g:shipping>
 <g:identifier_exists>no</g:identifier_exists>
 </item>
 <item>
@@ -1160,7 +1160,7 @@
 <g:condition>new</g:condition>
 <g:brand>ShoNim Choices</g:brand>
 <g:product_type>Electronics</g:product_type>
-<g:shipping>PK::Standard:130.00 PKR</g:shipping>
+<g:shipping>PK::Standard:0.00 PKR</g:shipping>
 <g:identifier_exists>no</g:identifier_exists>
 </item>
 <item>
@@ -1230,7 +1230,7 @@
 <g:condition>new</g:condition>
 <g:brand>ShoNim Choices</g:brand>
 <g:product_type>Men's Fashion</g:product_type>
-<g:shipping>PK::Standard:130.00 PKR</g:shipping>
+<g:shipping>PK::Standard:0.00 PKR</g:shipping>
 <g:identifier_exists>no</g:identifier_exists>
 </item>
 <item>
@@ -1300,7 +1300,7 @@
 <g:condition>new</g:condition>
 <g:brand>ShoNim Choices</g:brand>
 <g:product_type>Shoes</g:product_type>
-<g:shipping>PK::Standard:130.00 PKR</g:shipping>
+<g:shipping>PK::Standard:0.00 PKR</g:shipping>
 <g:identifier_exists>no</g:identifier_exists>
 </item>
 <item>
